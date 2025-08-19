@@ -344,6 +344,7 @@ spec:
                     enum:
                     - ADMIN
                     - GRANT
+                    - SET
                     type: string
                 type: object
               managementPolicies:

@@ -97,6 +97,7 @@ type GrantOption string
 const (
 	GrantOptionAdmin GrantOption = "ADMIN"
 	GrantOptionGrant GrantOption = "GRANT"
+	GrantOptionGrant GrantOption = "SET"
 )
 
 // GrantParameters define the desired state of a PostgreSQL grant instance.
@@ -109,7 +110,7 @@ type GrantParameters struct {
 	// WithOption allows an option to be set on the grant.
 	// See https://www.postgresql.org/docs/current/sql-grant.html for available
 	// options for each grant type, and the effects of applying the option.
-	// +kubebuilder:validation:Enum=ADMIN;GRANT
+	// +kubebuilder:validation:Enum=ADMIN;GRANT;SET
 	// +optional
 	WithOption *GrantOption `json:"withOption,omitempty"`
 
